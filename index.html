@@ -1,0 +1,150 @@
+<!--
+  Section   : Web Dev I - Lab Assignment 2
+  Project   : Personal Portfolio Website (CSS Core)
+  Page      : index.html
+  Author    : Yash
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Yash, a B.Tech student at K.R. Mangalam University.">
+  <title>Yash | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Accessibility: skip link -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===== HEADER & NAVIGATION ===== -->
+  <header id="top" class="site-header">
+    <p class="logo">Yash &mdash; Portfolio</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <h1>Hi, I am Yash</h1>
+      <p>I am a B.Tech student learning web development. I enjoy building small websites and I am working towards becoming a full stack developer.</p>
+      <p class="hero-links"><a href="#projects" class="btn">See my projects</a> <a href="#contact" class="btn btn-light">Contact me</a></p>
+    </section>
+
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <hr>
+      <div class="about-box">
+        <div class="photo-wrap">
+          <img src="images/profile.jpg" alt="Portrait of Yash in a white shirt" width="200" height="244">
+          <span class="badge">B.Tech</span>
+        </div>
+        <div class="about-text">
+      <p>I am a 1st-semester B.Tech student at K.R. Mangalam University, Gurugram. I started learning HTML, CSS and JavaScript this semester and I like turning small ideas into working web pages.</p>
+      <p>My goal is to learn front-end and back-end development, build real projects, and keep my code on GitHub.</p>
+      <p>GitHub: <a href="https://github.com/yashsaini4407-pixel" target="_blank" rel="noopener">github.com/yashsaini4407-pixel</a></p>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <hr>
+      <ul class="project-list">
+        <li>
+          <article class="card">
+            <h3>Personal Portfolio (HTML)</h3>
+            <p>A one-page portfolio built with semantic HTML5 tags, a skills table and a contact form.</p>
+            <p><a href="https://github.com/yashsaini4407-pixel/yash-lab1-portfolio-html" target="_blank" rel="noopener">View on GitHub</a></p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h3>Responsive Portfolio (CSS)</h3>
+            <p>The same portfolio styled with Flexbox, Grid, media queries and animations.</p>
+            <p><a href="https://github.com/yashsaini4407-pixel/yash-lab3-portfolio-css" target="_blank" rel="noopener">View on GitHub</a></p>
+          </article>
+        </li>
+        <li>
+          <article class="card">
+            <h3>JavaScript Quiz Game</h3>
+            <p>A console quiz that uses an array, a for loop, prompt() and alert() to score answers.</p>
+            <p><a href="https://github.com/yashsaini4407-pixel/yash-lab4-js-quiz" target="_blank" rel="noopener">View on GitHub</a></p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <hr>
+      <table>
+        <caption>Technical skills and my current learning level</caption>
+        <thead>
+          <tr>
+            <th scope="col">Skill</th>
+            <th scope="col">Used for</th>
+            <th scope="col">Learning level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">HTML5</th><td>Page structure and semantic tags</td><td>Intermediate</td></tr>
+          <tr><th scope="row">CSS3</th><td>Styling, Flexbox, Grid, responsive design</td><td>Intermediate</td></tr>
+          <tr><th scope="row">JavaScript</th><td>Logic, arrays, loops, functions</td><td>Beginner</td></tr>
+          <tr><th scope="row">Git and GitHub</th><td>Saving and sharing code</td><td>Beginner</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <h2>Contact Me</h2>
+      <hr>
+      <p>Email: <a href="mailto:yashsaini4407@gmail.com">yashsaini4407@gmail.com</a></p>
+
+      <form action="mailto:yashsaini4407@gmail.com" method="post" enctype="text/plain">
+        <p>
+          <label for="name">Name</label><br>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+        </p>
+        <p>
+          <label for="email">Email</label><br>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </p>
+        <p>
+          <label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="5" cols="40" placeholder="Write your message here" required></textarea>
+        </p>
+        <p><button type="submit" class="btn">Send message</button></p>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>&copy; 2026 Yash. B.Tech, K.R. Mangalam University.</p>
+      </footer>
+
+  <!-- Fixed back-to-top button -->
+  <a href="#top" class="back-to-top" aria-label="Back to top">&uarr;</a>
+
+</body>
+</html>
